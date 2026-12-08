@@ -34,10 +34,10 @@ A local **SQL Server Integration Services (SSIS)** and **T-SQL QA Validation** p
 | Total Valid Revenue (`SUM(order_amount)`) | 1792.74 | 1792.74 | Pass |
 
 ### SSIS Data Flow Execution
-[Screenshots/ssis_data_flow.png]
+![SSIS Data Flow Execution](Screenshots/ssis_data_flow.png)
 
 ### SSMS Post-Load SQL Validation
-[Screenshots/ssms_validation_results.png]
+![SSMS Validation Results](Screenshots/ssms_validation_results.png)
 
 ---
 
