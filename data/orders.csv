@@ -1,0 +1,13 @@
+order_id,customer_name,customer_email,order_amount,order_status,order_date
+1001,Aarav Mehta,aarav.mehta@example.com,149.99,COMPLETED,2026-12-01
+1002,Priya Nair,priya.nair@example.com,89.50,COMPLETED,2026-12-01
+1003,Rohan Verma,rohan.verma@example.com,240.00,PENDING,2026-12-02
+1004,Sneha Reddy,sneha.reddy@example.com,59.00,COMPLETED,2026-12-02
+1005,Vikram Rao,,120.00,COMPLETED,2026-12-03
+1006,Ananya Iyer,ananya.iyer@example.com,310.25,COMPLETED,2026-12-03
+1007,Karthik Nair,karthik.nair@example.com,-45.00,CANCELLED,2026-12-04
+1008,Divya Sharma,divya.sharma@example.com,199.00,COMPLETED,2026-12-04
+1009,Siddharth Joshi,siddharth.joshi@example.com,75.25,PENDING,2026-12-05
+1010,Meera Krishnan,meera.krishnan@example.com,420.00,COMPLETED,2026-12-05
+1011,Nikhil Gupta,nikhil.gupta@example.com,64.75,COMPLETED,2026-12-06
+1012,Pooja Desai,pooja.desai@example.com,185.00,COMPLETED,2026-12-06
